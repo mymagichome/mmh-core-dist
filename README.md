@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/mymagichome/mmh-core-dist/main/logo.png" alt="My Magic Home" width="120"></p>
+
 # MMH Core
 
 Integração da **My Magic Home** para Home Assistant: o que é igual em todas as casas
