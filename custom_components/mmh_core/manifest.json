@@ -1,0 +1,13 @@
+{
+  "domain": "mmh_core",
+  "name": "MMH Core",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/mymagichome/mmh-core-dist",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/mymagichome/mmh-core-dist/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.2"
+}
