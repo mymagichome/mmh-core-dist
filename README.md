@@ -11,7 +11,8 @@ Instalação: HACS → Integrações → ⋮ → Repositórios personalizados �
 
 Serviços: `mmh_core.salvar_cena`, `mmh_core.renomear`, `mmh_core.estrutura`,
 `mmh_core.sincronizar_icones`, `mmh_core.organizar_areas`, `mmh_core.limpar_areas`,
-`mmh_core.tomada_timer`, `mmh_core.tomada_agenda` e `mmh_core.tomada_aparelho`.
+`mmh_core.tomada_timer`, `mmh_core.tomada_agenda`, `mmh_core.tomada_aparelho`, `mmh_core.tv_testar`
+e `mmh_core.ar_testar`.
 
 ## Tomadas
 
@@ -26,6 +27,19 @@ Serviços: `mmh_core.salvar_cena`, `mmh_core.renomear`, `mmh_core.estrutura`,
   6 = domingo). Desliga antes do liga = desliga no dia seguinte.
 - **`sensor.mmh_tomadas_programacao`:** atributos `tomadas` (timer, agenda e próximo evento de
   cada tomada) e `aparelhos` (catálogo com nome e ícone).
+
+## TV e ar montados por papéis
+
+Opcional, vaga por vaga — quem não configura continua exatamente como estava.
+
+- **TV:** a vaga junta a TV de verdade com o jeito de ligar (rede/WoL, botão, controle ou a própria
+  TV), a tomada (liga antes; só corta se o cliente escolher), o som (soundbar) e os apps favoritos.
+  `mmh_core.tv_testar` confere cada parte e pode ligar de verdade.
+- **Ar:** a vaga junta a máquina com o termômetro do ambiente, a umidade e a **confirmação** (medidor de
+  consumo: mostra se o ar ligou de verdade, também pelo controle remoto). **Janela** aberta com o ar
+  ligado avisa os moradores (não desliga). **Horário** (empresas): fora do expediente o ar desliga
+  sozinho depois de 2 h. `mmh_core.ar_testar` confere cada parte.
+- Montados pelo card Nomes (abas TVs e Ar) dos MMH Cards.
 
 O pacote da integração vem no `mmh_core.zip` de cada versão (Releases). A pasta
 `custom_components/mmh_core` deste repositório tem só o `manifest.json`, que o HACS
